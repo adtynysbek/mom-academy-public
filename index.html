@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Академия материнства — Нелли Танспек</title>
+<meta name="claude:search" content="Лендинг-страница «Академия материнства»: представление эксперта по естественному уходу за ребенком, запись на экспресс-диагностику и выбор курса по возрасту ребенка (0–3, 3–6, 6–9, 9–12 месяцев или беременность). Розово-персиковый дизайн, адаптивная вёрстка для телефона. Похоже на лендинг онлайн-курсов для мам.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;700&family=Unbounded:wght@500;700&display=swap" rel="stylesheet">
+<style>
+:root{--pink:#d6247f;--pink2:#ff8fb1;--ink:#3a2a33;--muted:#7d6670;--card:#fff}
+*{box-sizing:border-box;margin:0}
+body{font-family:Manrope,system-ui,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff3d9 0,#ffd9d9 45%,#ffc4d6 100%);min-height:100vh;line-height:1.55}
+.wrap{max-width:960px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-family:Unbounded,Manrope,sans-serif;color:var(--pink);line-height:1.2}
+.hero{padding:64px 0 40px;text-align:center}
+.eyebrow{font-family:Unbounded;font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted)}
+.hero h1{font-size:clamp(40px,9vw,72px);margin:10px 0 6px}
+.name{font-family:Unbounded;font-size:clamp(22px,4.5vw,32px);font-weight:700}
+.role{margin:10px auto 0;max-width:560px;font-size:18px}
+.stats{display:flex;gap:14px;justify-content:center;flex-wrap:wrap;margin-top:24px}
+.stat{background:rgba(255,255,255,.75);border-radius:16px;padding:12px 18px;font-weight:700}
+.stat b{color:var(--pink);font-family:Unbounded;font-size:20px;display:block}
+.btn{display:inline-block;border:0;cursor:pointer;background:var(--pink);color:#fff;font:700 17px Manrope;padding:15px 34px;border-radius:999px;text-decoration:none;box-shadow:0 8px 20px rgba(214,36,127,.3);transition:transform .15s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:#fff;color:var(--pink);box-shadow:none;border:2px solid var(--pink)}
+.cta{background:#fff;border-radius:28px;padding:36px 24px;text-align:center;box-shadow:0 12px 40px rgba(214,36,127,.15);margin:20px 0 56px}
+.cta h2{font-size:clamp(22px,4.5vw,30px);margin-bottom:10px}
+.price{font-family:Unbounded;font-size:clamp(30px,7vw,46px);color:var(--ink);margin:6px 0 18px}
+.price small{font-size:.45em;color:var(--muted)}
+.note{margin-top:12px;font-size:14px;color:var(--pink);min-height:20px}
+.sel{text-align:center}
+.sel h2{font-size:clamp(24px,5vw,34px)}
+.sel p{color:var(--muted);margin:8px 0 22px}
+.ages{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.age{background:#fff;color:var(--ink);border:2px solid transparent;border-radius:18px;padding:16px 22px;font:700 16px Manrope;cursor:pointer;min-width:150px;transition:.15s}
+.age:hover{border-color:var(--pink2)}
+.age[aria-pressed=true]{background:var(--pink);color:#fff;box-shadow:0 8px 20px rgba(214,36,127,.3)}
+#result{margin:36px 0 64px;scroll-margin-top:20px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:20px}
+.course{background:var(--card);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:12px;box-shadow:0 8px 28px rgba(0,0,0,.06);animation:in .3s ease}
+@keyframes in{from{opacity:0;transform:translateY(10px)}}
+.tag{align-self:flex-start;background:#ffe3ee;color:var(--pink);font-weight:700;font-size:13px;padding:4px 12px;border-radius:999px}
+.course h3{font-size:20px}
+.course ul{padding-left:20px;color:var(--muted)}
+.prices{display:flex;gap:10px;flex-wrap:wrap;margin-top:auto}
+.p{flex:1;min-width:120px;background:#fff6f9;border-radius:14px;padding:10px 14px}
+.p span{display:block;font-size:13px;color:var(--muted)}
+.p b{font-size:18px}
+.guess{font-size:12px;color:#a06a00;background:#fff3cd;border-radius:8px;padding:6px 10px}
+.why{padding:20px 0 70px}
+.why h2{text-align:center;font-size:clamp(22px,4.5vw,30px);margin-bottom:24px}
+.why .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.why .box{background:rgba(255,255,255,.7);border-radius:20px;padding:20px}
+.why .box b{color:var(--pink)}
+footer{text-align:center;color:var(--muted);font-size:14px;padding:30px 0 50px}
+</style>
+</head>
+<body>
+<header class="hero wrap">
+  <div class="eyebrow">Академия материнства</div>
+  <h1>Кто я?</h1>
+  <div class="name">Нелли Танспек</div>
+  <p class="role">Специалист по естественному уходу за ребенком и мама 3 детей. Обучила 2000+ мам и помогла им решить проблемы с ребенком в материнстве.</p>
+  <div class="stats">
+    <div class="stat"><b>2000+</b>обученных мам</div>
+    <div class="stat"><b>3</b>детей</div>
+    <div class="stat"><b>0–12</b>месяцев: курсы по возрасту</div>
+  </div>
+</header>
+
+<main class="wrap">
+  <section class="cta" id="diag">
+    <h2>Запишись на экспресс-диагностику</h2>
+    <div class="price">3 000 ₸ <small>всего</small></div>
+    <button class="btn" id="signup">Записаться</button>
+    <div class="note" id="signupNote" role="status"></div>
+  </section>
+
+  <section class="sel" id="ages">
+    <h2>Какой возраст вашего ребенка?</h2>
+    <p>Выберите возраст вашего ребенка</p>
+    <div class="ages" id="ageBtns"></div>
+  </section>
+
+  <section id="result" aria-live="polite"></section>
+
+  <section class="why">
+    <h2>Новый возраст — новый уход</h2>
+    <div class="grid">
+      <div class="box"><b>50+ видеоуроков</b><br>на каждом курсе, с методологией на основе геймификации</div>
+      <div class="box"><b>Домашние задания</b><br>и личное сопровождение 2 недели</div>
+      <div class="box"><b>Короткие уроки</b><br>на платформе Courstore, удобно смотреть с ребенком</div>
+    </div>
+  </section>
+</main>
+<footer>Академия материнства · поддержка мам на всех этапах жизни</footer>
+
+<script>
+const SIGNUP_URL = "https://wa.me/77066260633?text="+encodeURIComponent("Здравствуйте! Хочу записаться");
+const care = (label, tag) => ({
+  tag, title: "Формула материнства " + label,
+  items: ["Алгоритм решения проблем с ребенком именно в этом возрасте","50+ коротких видеоуроков на платформе Courstore","Домашние задания и личное сопровождение 2 недели"],
+  prices: [["Стандарт","19 900 ₸"],["Премиум","39 900 ₸"]]
+});
+const feeding = {
+  tag:"Питание", title:"Курс по введению прикорма",
+  items:["Как и когда вводить прикорм при естественном уходе","Видеоуроки и сопровождение"],
+  prices:[["Стандарт","24 900 ₸"],["Премиум","39 900 ₸"]]
+};
+const DATA = {
+  "0–3 месяца":[care("0–3 месяца","0–3 месяца")],
+  "3–6 месяцев":[care("3–6 месяцев","3–6 месяцев")],
+  "6–9 месяцев":[care("6–9 месяцев","6–9 месяцев"),feeding],
+  "9–12 месяцев":[care("9–12 месяцев","9–12 месяцев")],
+  "Я пока беременна":[{
+    tag:"Беременность", title:"Подготовка к родам и послеродовому уходу",
+    items:["Дородовой курс: подготовка к родам и послеродовому уходу","Запишитесь, и мы напишем вам в WhatsApp с деталями"],
+    prices:[], guess:"Черновик: состав и цена дородового курса не определены (в презентации он в разработке)"
+  }]
+};
+const btns = document.getElementById("ageBtns"), res = document.getElementById("result");
+Object.keys(DATA).forEach(k=>{
+  const b=document.createElement("button");b.className="age";b.textContent=k;b.setAttribute("aria-pressed","false");
+  b.onclick=()=>show(k,b);btns.appendChild(b);
+});
+function esc(s){return s.replace(/[&<>]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;"}[c]))}
+function show(k,b){
+  btns.querySelectorAll(".age").forEach(x=>x.setAttribute("aria-pressed",x===b));
+  res.innerHTML = '<div class="grid">'+DATA[k].map(c=>`
+    <article class="course"><span class="tag">${esc(c.tag)}</span><h3>${esc(c.title)}</h3>
+    <ul>${c.items.map(i=>"<li>"+esc(i)+"</li>").join("")}</ul>
+    ${c.guess?'<div class="guess">'+esc(c.guess)+'</div>':''}
+    ${c.prices.length?'<div class="prices">'+c.prices.map(p=>`<div class="p"><span>${p[0]}</span><b>${p[1]}</b></div>`).join("")+'</div>':''}
+    <button class="btn ghost" data-act="enroll">${c.prices.length?"Записаться на курс":"Записаться на дородовой курс"}</button></article>`).join("")+'</div>';
+  res.querySelectorAll("[data-act]").forEach(x=>x.onclick=go);
+  res.scrollIntoView({behavior:"smooth",block:"start"});
+}
+function go(){
+  if(SIGNUP_URL){location.href=SIGNUP_URL;return}
+  document.getElementById("signupNote").textContent="WhatsApp пока не подключен (превью).";
+  document.getElementById("diag").scrollIntoView({behavior:"smooth"});
+}
+document.getElementById("signup").onclick=go;
+</script>
+</body>
+</html>
